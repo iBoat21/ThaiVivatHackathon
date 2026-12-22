@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="InsureSmart Platform — เว็บแอปพลิเคชันบริหารจัดการประกันภัยอัจฉริยะ ครบทั้งตรวจสอบกรมธรรม์ แพ็กเกจคู่ ประกันสัตว์เลี้ยง และคำนวณภาษีตามกฎหมาย" />
+  <title>InsureSmart — Private Wealth &amp; Life Protection Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation (Desktop) -->
+    <aside class="sidebar" aria-label="เมนูหลัก">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <path d="M14 2.5L23.5 6.5V13.8C23.5 19.6 19.4 23.9 14 25.6C8.6 23.9 4.5 19.6 4.5 13.8V6.5L14 2.5Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M10 14.2L12.8 17L18.5 11" stroke="#C8A563" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <span class="brand-name">Insure<em>Smart</em></span>
+          <span class="brand-tag">Protection Concierge</span>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="sideNav">
+        <button class="nav-item active" data-view="dashboard" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>ภาพรวมกรมธรรม์</span>
+        </button>
+        <button class="nav-item" data-view="verify" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 3v6c0 5-3.5 9-7 11-3.5-2-7-6-7-11V5l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>ตรวจสอบ &amp; เทียบแผน</span>
+        </button>
+        <button class="nav-item" data-view="payments" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+          <span>ผ่อนชำระ &amp; จุดคุ้มทุน</span>
+        </button>
+        <button class="nav-item" data-view="bundle" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>แพ็กเกจคู่ &amp; ครอบครัว</span>
+          <span class="nav-pill">New</span>
+        </button>
+        <button class="nav-item" data-view="pet" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M12 12c-3 0-5.5 2.4-5.5 5 0 1.8 1.5 3 3.2 3 .9 0 1.6-.4 2.3-.4s1.4.4 2.3.4c1.7 0 3.2-1.2 3.2-3 0-2.6-2.5-5-5.5-5z"/></svg>
+          <span>ประกันสัตว์เลี้ยง</span>
+          <span class="nav-pill">New</span>
+        </button>
+        <button class="nav-item" data-view="tax" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+          <span>ภาษี &amp; กฎหมาย</span>
+        </button>
+        <button class="nav-item" data-view="guardrails" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          <span>อินไซต์ &amp; เกราะป้องกัน</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="trust-card">
+          <div class="trust-dot-row">
+            <span class="status-dot live"></span>
+            <span class="trust-label">OIC &amp; RD Compliant</span>
+          </div>
+          <p>Demo นี้คำนวณตามเกณฑ์กรมสรรพากรและ คปภ. พร้อมโหมด PDPA &amp; 2FA</p>
+        </div>
+        <button class="btn-ghost-sm" id="openTermsBtn" type="button">
+          เบี้ยประกัน vs. ดอกเบี้ย?
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <!-- Top Glass Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand">
+            <span class="brand-name">Insure<em>Smart</em></span>
+          </div>
+          <div class="page-heading">
+            <h1 id="pageTitle">ภาพรวมกรมธรรม์</h1>
+            <p id="pageSubtitle">จัดการความคุ้มครอง ภาษี และสิทธิ์ทางกฎหมายในมุมมองเดียว</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="persona-switch" role="group" aria-label="เลือกโปรไฟล์ช่วงวัย">
+            <span class="persona-label">โปรไฟล์ตัวอย่าง</span>
+            <div class="persona-pills" id="personaPills">
+              <button class="persona-pill" data-persona="firstjobber" type="button">First Jobber</button>
+              <button class="persona-pill active" data-persona="family" type="button">Family</button>
+              <button class="persona-pill" data-persona="retirement" type="button">Retirement</button>
+            </div>
+          </div>
+          <button class="security-chip" id="securityChip" type="button" title="ตั้งค่า 2FA และ PDPA">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <span>2FA</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Horizontal Navigation -->
+      <nav class="mobile-nav" id="mobileNav" aria-label="เมนูหลักมือถือ">
+        <button class="m-nav-item active" data-view="dashboard" type="button">ภาพรวม</button>
+        <button class="m-nav-item" data-view="verify" type="button">ตรวจสอบ</button>
+        <button class="m-nav-item" data-view="payments" type="button">ผ่อน/คุ้มทุน</button>
+        <button class="m-nav-item" data-view="bundle" type="button">แพ็กเกจคู่</button>
+        <button class="m-nav-item" data-view="pet" type="button">สัตว์เลี้ยง</button>
+        <button class="m-nav-item" data-view="tax" type="button">ภาษี/กฎหมาย</button>
+        <button class="m-nav-item" data-view="guardrails" type="button">เกราะป้องกัน</button>
+      </nav>
+
+      <!-- Dynamic Content Container -->
+      <main class="content" id="viewContainer" tabindex="-1"></main>
+
+      <footer class="app-footer">
+        <span>InsureSmart Platform Demo • ข้อมูลจำลองเพื่อการนำเสนอ Hackathons และการศึกษา</span>
+        <span>บทบาทแพลตฟอร์ม: เครื่องมือบริหารจัดการและเปรียบเทียบ มิใช่ผู้รับประกันโดยตรง</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Native Dialog: Policy Detail -->
+  <dialog class="modal" id="policyDialog" aria-labelledby="policyDialogTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="policyDialogEyebrow">รายละเอียดกรมธรรม์</span>
+          <h2 id="policyDialogTitle">-</h2>
+        </div>
+        <button class="icon-btn" data-close-dialog="policyDialog" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-body" id="policyDialogBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Native Dialog: Add Pet -->
+  <dialog class="modal" id="addPetDialog" aria-labelledby="addPetDialogTitle">
+    <form class="modal-inner" id="addPetForm">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Pet Parent Onboarding</span>
+          <h2 id="addPetDialogTitle">เพิ่มโปรไฟล์สัตว์เลี้ยงใหม่</h2>
+        </div>
+        <button class="icon-btn" data-close-dialog="addPetDialog" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-body form-grid">
+        <label class="field">
+          <span>ชื่อสัตว์เลี้ยง</span>
+          <input type="text" name="name" required placeholder="เช่น น้องลาเต้" />
+        </label>
+        <label class="field">
+          <span>ชนิด</span>
+          <select name="species">
+            <option value="แมว">แมว</option>
+            <option value="สุนัข">สุนัข</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>สายพันธุ์</span>
+          <input type="text" name="breed" required placeholder="เช่น Scottish Fold" />
+        </label>
+        <label class="field">
+          <span>อายุ (ปี)</span>
+          <input type="number" name="age" min="0" max="12" step="0.5" value="1" required />
+        </label>
+        <label class="field full">
+          <span>เลขไมโครชิป (Anti-Fraud ID)</span>
+          <input type="text" name="microchip" placeholder="900-182-004-XXXXXX (กรอกภายหลังได้)" />
+        </label>
+        <div class="callout-warn full">
+          <strong>เกราะป้องกัน:</strong> ประกันสัตว์เลี้ยงเป็นประกันวินาศภัย <strong>ไม่สามารถลดหย่อนภาษีได้</strong> และอาจมีระยะรอคอยรวมถึงข้อยกเว้นโรคที่เป็นมาก่อน
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" data-close-dialog="addPetDialog" type="button">ยกเลิก</button>
+        <button class="btn-primary" type="submit">บันทึกโปรไฟล์สัตว์เลี้ยง</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Native Dialog: Tax Certificate Preview -->
+  <dialog class="modal modal-wide" id="certDialog" aria-labelledby="certDialogTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">E-Tax Certificate Preview</span>
+          <h2 id="certDialogTitle">หนังสือรับรองการชำระเบี้ยประกันภัย (ตัวอย่าง)</h2>
+        </div>
+        <button class="icon-btn" data-close-dialog="certDialog" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-body" id="certDialogBody"></div>
+      <div class="modal-footer">
+        <button class="btn-secondary" data-close-dialog="certDialog" type="button">ปิด</button>
+        <button class="btn-primary" id="printCertBtn" type="button">พิมพ์ / บันทึก PDF</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Dialog: Terminology & Guardrail -->
+  <dialog class="modal" id="termsDialog" aria-labelledby="termsDialogTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Tax &amp; Terminology Guardrail</span>
+          <h2 id="termsDialogTitle">เข้าใจให้ถูก: “เบี้ยประกัน” vs. “ดอกเบี้ย”</h2>
+        </div>
+        <button class="icon-btn" data-close-dialog="termsDialog" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-body" id="termsDialogBody">
+        <div class="compare-mini-grid">
+          <div class="mini-card good">
+            <span class="badge badge-success">คำที่ถูกต้อง</span>
+            <h3>เบี้ยประกันภัย (Premium)</h3>
+            <p>จำนวนเงินที่ผู้เอาประกันจ่ายให้บริษัทประกันเพื่อแลกกับความคุ้มครอง แพ็กเกจคู่/ครอบครัวช่วยลดส่วนนี้ได้จริงผ่านส่วนลดกลุ่มและค่าบริหารจัดการ</p>
+          </div>
+          <div class="mini-card bad">
+            <span class="badge badge-danger">มักสับสน</span>
+            <h3>ดอกเบี้ย (Interest)</h3>
+            <p>ผลตอบแทนหรือต้นทุนจากการกู้ยืม/ฝากเงิน ไม่ใช่ค่าใช้จ่ายของประกัน และการซื้อประกันแพ็กเกจคู่ <strong>ไม่ได้เพิ่มเพดานลดหย่อนภาษี</strong> เกินที่กรมสรรพากรกำหนด</p>
+          </div>
+        </div>
+        <div class="callout-info" style="margin-top:16px">
+          <strong>แล้วทำไมแพ็กเกจคู่ยังคุ้มกว่า?</strong><br/>
+          ช่วยประหยัด <strong>ค่าเบี้ยประกันสุทธิรวมของบ้าน</strong> และช่วยให้ระบบ <strong>Tax Optimization Engine</strong> จัดสรรสิทธิ์ที่มีอยู่จริงตามกฎหมายให้คุ้มที่สุด (เช่น ประกันสุขภาพบิดามารดา ≤ 15,000 บ. และประกันชีวิตคู่สมรสไม่มีรายได้ ≤ 10,000 บ.)
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-primary" data-close-dialog="termsDialog" type="button">เข้าใจชัดเจน</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Dialog: PDPA & 2FA -->
+  <dialog class="modal" id="privacyDialog" aria-labelledby="privacyDialogTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Privacy, Consent &amp; Security</span>
+          <h2 id="privacyDialogTitle">ศูนย์จัดการความปลอดภัยและ PDPA</h2>
+        </div>
+        <button class="icon-btn" data-close-dialog="privacyDialog" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-body" id="privacyDialogBody"></div>
+      <div class="modal-footer">
+        <button class="btn-primary" data-close-dialog="privacyDialog" type="button">บันทึกการตั้งค่า</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Stack -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
